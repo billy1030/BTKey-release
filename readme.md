@@ -33,6 +33,15 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 
 ---
 
+## Screenshots
+
+| Android (Sender) | Windows (Receiver) |
+|:---:|:---:|
+| <img src="andorid.jpeg" alt="BTKey Android app — type Chinese and send" width="300"> | <img src="pc.png" alt="BTKey Chinese Windows settings" width="420"> |
+| Type Chinese with Gboard and tap **Send** | Windows tray app settings & connection status |
+
+---
+
 ## Quick Start
 
 ### Combo A: Windows/macOS + Android Phone (BTKey)
