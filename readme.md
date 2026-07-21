@@ -88,48 +88,6 @@ Both applications share the same network message structure defined in `protocol/
 
 ---
 
-## Development & Build Guide
-
-### Setup Toolchain
-On macOS, you can set up all dependencies (JDK, .NET, Android SDK tools) using:
-```bash
-./scripts/setup-dev-env.sh
-```
-
-### Build Targets
-
-#### Android App (BTKey)
-```bash
-cd android && ./gradlew :app:assembleDebug
-```
-
-#### Windows Tray App
-Building the app from source requires the **.NET 8 SDK** to be installed on your development machine.
-
-* **Development Build**:
-  ```bash
-  # Local debug build (cross-platform targeted)
-  cd windows && dotnet build BtKeyChinese.sln -c Debug -p:EnableWindowsTargeting=true
-  ```
-
-* **Production Publishing Options**:
-  * **Self-Contained (Recommended for distribution)**: Packages the entire .NET runtime inside a single `.exe` file. The target PC does not need any .NET version pre-installed.
-    ```bash
-    dotnet publish BtKeyChinese.TrayApp -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publish/
-    ```
-  * **Framework-Dependent**: Generates a very small binary, but the target Windows machine must have the .NET 8 Desktop Runtime installed.
-    ```bash
-    dotnet publish BtKeyChinese.TrayApp -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish/
-    ```
-
-#### macOS Companion App
-```bash
-./scripts/build-macos-app.sh
-```
-This script compiles the Swift application, structures it into `macos/BtKeyChinese.app`, and applies ad-hoc codesigning.
-
----
-
 ## FAQ
 
 **Q: Why doesn't the macOS receiver paste anything?**
