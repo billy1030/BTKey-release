@@ -1,13 +1,15 @@
 # BTKey
 
-Companion project designed to use your Android phone as an input bridge/medium via Bluetooth, allowing you to seamlessly send Chinese characters and arbitrary Unicode characters to a PC (Windows/macOS).
+**BTKey** stands for **Bluetooth Keyboard for Chinese**. It is a companion project that turns your Android phone into a Bluetooth input bridge, so you can simply use the phone's existing keyboard (e.g., Gboard) to type Chinese characters, emojis, or any arbitrary Unicode text and have it sent instantly to a PC (Windows/macOS).
+
+In short: type on your phone with the IME you already use every day → the text shows up on your computer. No special keyboard, no system-IME setup.
 
 ### Core Objective & Advantages
-Traditional hardware-based remote keyboards (Bluetooth HID profile) only transmit keyboard scan codes, which are limited to standard ASCII keys. They cannot natively transmit complex Unicode payloads such as Chinese Hanzi (`你`, `好`), emojis, or mathematical symbols. 
+Traditional hardware-based remote keyboards (Bluetooth HID profile) only transmit keyboard scan codes, which are limited to standard ASCII keys. They cannot natively transmit complex Unicode payloads such as Chinese Hanzi (`你`, `好`), emojis, or mathematical symbols.
 
 BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payloads over an active Bluetooth SPP connection. This allows you to:
-1.  Use your phone's keyboard (e.g., Gboard, swipe-typing, voice recognition) as a high-speed input medium.
-2.  Transmit any complex Unicode string instantly.
+1.  Reuse your phone's stock keyboard (Gboard, swipe-typing, voice recognition, etc.) as a high-speed input medium — no custom IME required.
+2.  Transmit any complex Unicode string instantly, including Chinese, emojis, and mathematical symbols.
 3.  Directly paste or input the characters into focused fields on the target device.
 4.  Send physical Return/Enter key presses via the dedicated **Return** button to submit forms, send messages, or go to the next line in the active application.
 5.  **Remote Send Trigger**: Use global hotkeys on your computer to trigger the phone app's Send operation (Right Shift or Right Command on macOS; Right Shift or Right Control on Windows) for hands-free voice typing flow.
