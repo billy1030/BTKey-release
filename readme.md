@@ -4,6 +4,19 @@
 
 In short: type on your phone with the IME you already use every day → the text shows up on your computer. No special keyboard, no system-IME setup.
 
+## Support / Donations
+
+If BTKey-Chinese saved you a few minutes of typing every day, consider buying me a coffee ☕ — it keeps the project alive and pays for the test devices.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/billy1030)
+
+Your support goes toward:
+- Buying Bluetooth test phones and macOS/Windows hardware for regression testing
+- Covering Apple Developer fees for the macOS companion app
+- Paying for code-signing certificates so the Windows/macOS builds can be distributed safely
+
+Every contribution, big or small, is appreciated. Thank you! 🙏
+
 ### Core Objective & Advantages
 Traditional hardware-based remote keyboards (Bluetooth HID profile) only transmit keyboard scan codes, which are limited to standard ASCII keys. They cannot natively transmit complex Unicode payloads such as Chinese Hanzi (`你`, `好`), emojis, or mathematical symbols.
 
