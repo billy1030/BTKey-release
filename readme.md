@@ -1,4 +1,4 @@
-# BTKey
+# BTKey-Chinese
 
 **BTKey** stands for **Bluetooth Keyboard for Chinese**. It is a companion project that turns your Android phone into a Bluetooth input bridge, so you can simply use the phone's existing keyboard (e.g., Gboard) to type Chinese characters, emojis, or any arbitrary Unicode text and have it sent instantly to a PC (Windows/macOS).
 
