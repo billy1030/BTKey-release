@@ -54,21 +54,6 @@ Using Bluetooth Classic SPP (Serial Port Profile). Ideal for desktop/laptop comp
 
 ---
 
-## Repository Structure
-
-```
-├── android/            # BTKey Android App (Kotlin)
-├── windows/            # BTKey Windows .NET 8 WPF Tray App
-├── macos/              # BTKey macOS companion Swift app
-│   ├── Sources/        # Swift Source code (BtKeyMac / BtKeyCore)
-│   └── Package.swift   # Swift Package description
-├── protocol/           # Wire protocol specs (shared)
-├── release/            # Pre-compiled APKs, EXEs, and ZIPs
-└── scripts/            # Build and environment setup shell/batch scripts
-```
-
----
-
 ## Technical Architecture
 
 Both applications share the same network message structure defined in `protocol/PROTOCOL.md`:
