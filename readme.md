@@ -25,9 +25,10 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 Using Bluetooth Classic SPP (Serial Port Profile). Ideal for desktop/laptop computers.
 
 #### 1. Install the Apps
-- **Android**: Sideload `release/BTKey-Chinese-0.3.6-debug.apk` onto your phone. This is a regular app, not a system keyboard.
-- **Windows**: Download and run `release/BtKeyChinese-0.3-win-x64-setup.exe`. The .NET 8 Desktop Runtime is bundled in.
-- **macOS**: Extract `release/BtKeyChinese-macOS.zip` and move `BtKeyChinese.app` to your `/Applications` directory.
+Download the latest binaries from the [Releases](../../releases) page:
+- **Android**: Sideload `BTKey-Chinese-0.3.6-release.apk` onto your phone. This is a regular app, not a system keyboard.
+- **Windows**: Download and run the latest `BtKeyChinese-windows.zip`. The .NET 8 Desktop Runtime is bundled in.
+- **macOS**: Download and extract `BtKeyChinese-macOS.zip`, then move `BtKeyChinese.app` to your `/Applications` directory.
 
 #### 2. Pair Your Devices
 - **Windows**: Pair your phone in Settings → Bluetooth & devices.
@@ -139,7 +140,7 @@ A: Stale baseband connections or cold starts could cause connection failures. Th
 A: Yes, the macOS client automatically filters paired Bluetooth devices by their Class of Device (CoD) major class, showing only phones (Major Class `Phone`) in the menu bar dropdown to avoid clutter from other peripherals.
 
 **Q: Do I need to run setup scripts to install the Windows app?**
-A: No. Just download `BtKeyChinese-0.3-win-x64-setup.exe` and double-click to install. It is a self-contained installation.
+A: No. Just download the Windows binary from the [Releases](../../releases) page and double-click to install. It is a self-contained installation.
 
 **Q: Why not use Bluetooth HID keyboard mode?**
 A: HID only supports hardware-level keyboard scancodes, which are restricted to standard keyboard characters (~100 ASCII keys). It cannot directly transmit complex Unicode characters like Chinese Hanzi (`你`). SPP handles arbitrary UTF-8 characters natively.
