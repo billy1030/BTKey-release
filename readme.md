@@ -26,6 +26,7 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 3.  Directly paste or input the characters into focused fields on the target device.
 4.  Send physical Return/Enter key presses via the dedicated **Return** button to submit forms, send messages, or go to the next line in the active application.
 5.  **Remote Send Trigger**: Use global hotkeys on your computer to trigger the phone app's Send operation (Right Shift or Right Command on macOS; Right Shift or Right Control on Windows) for hands-free voice typing flow.
+6.  **Auto Reconnect by Interval**: Set a custom auto-reconnect interval in minutes (default is 0/disabled) to automatically trigger connection maintenance or periodic re-establishment.
 
 | Project | Transport | Sender (Phone) | Receiver | Target OS |
 |---------|-----------|----------------|----------|-----------|
