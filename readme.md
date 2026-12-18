@@ -26,7 +26,7 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 3.  Directly paste or input the characters into focused fields on the target device.
 4.  Send physical Return/Enter key presses via the dedicated **Return** button to submit forms, send messages, or go to the next line in the active application.
 5.  **Remote Send Trigger**: Use global hotkeys on your computer to trigger the phone app's Send operation (Right Shift or Right Command on macOS; Right Shift or Right Control on Windows) for hands-free voice typing flow.
-6.  **Auto Reconnect by Interval**: Set a custom auto-reconnect interval in minutes (default is 0/disabled) to automatically trigger connection maintenance or periodic re-establishment.
+6.  **Auto Reconnect & Watchdog**: Built-in bidirectional `PING`/`PONG` watchdog (10s probe, 25s PC/Mac timeout, 35s Android timeout) automatically detects half-open Bluetooth drops, OS sleep/wake, and Bluetooth toggles, reconnecting automatically with exponential backoff. Also supports optional periodic auto-reconnect by interval (default 0/disabled).
 
 | Project | Transport | Sender (Phone) | Receiver | Target OS |
 |---------|-----------|----------------|----------|-----------|
@@ -51,13 +51,17 @@ Using Bluetooth Classic SPP (Serial Port Profile). Ideal for desktop/laptop comp
 
 #### 1. Install the Apps
 Download the latest binaries from the [Releases](../../releases) page:
-- **Android**: Sideload `BTKey-Chinese-0.3.6-release.apk` onto your phone. This is a regular app, not a system keyboard.
+- **Android**: Sideload `BTKey-Chinese-0.38-release.apk` onto your phone. This is a regular app, not a system keyboard.
 - **Windows**: Download and run the latest `BtKeyChinese-windows.zip`. The .NET 8 Desktop Runtime is bundled in.
 - **macOS**: Download and extract `BtKeyChinese-macOS.zip`, then move `BtKeyChinese.app` to your `/Applications` directory.
 
 #### 2. Pair Your Devices
 - **Windows**: Pair your phone in Settings → Bluetooth & devices.
 - **macOS**: Pair your phone in System Settings → Bluetooth.
+> [!NOTE]
+> **Bluetooth Pairing Notes**:
+> 1. Clear existing Bluetooth pairing settings on both devices (forget/remove the device on both Android and PC if previously paired).
+> 2. Start pairing from the Android device to add the PC, and accept the pairing request on the PC side.
 
 #### 3. Run and Grant Permissions
 - **Windows**: Launch the tray app. Setup the auto-start option if prompted.
@@ -117,7 +121,7 @@ Both applications share the same network message structure defined in `protocol/
 A: You likely need to grant Accessibility permissions. Go to **System Settings → Privacy & Security → Accessibility**, remove `BTKey Chinese`, and add it again. 
 
 **Q: Why does the macOS app fail to reconnect after a disconnection?**
-A: Stale baseband connections or cold starts could cause connection failures. The current version resolves this by automatically scheduling a background retry loop every 2 seconds on connection failure, disconnect, or timeout (connection attempts are aborted and retried after a 10-second timeout). Additionally, the app automatically connects to the paired phone on startup (or the last-connected phone if multiple are paired).
+A: Stale baseband connections, system sleep/wake, or silent RFCOMM drops can interrupt Bluetooth links. v0.38 includes a bidirectional `PING`/`PONG` watchdog (10s probe / 25s timeout), macOS sleep/wake recovery, and exponential backoff reconnection (1s → 15s cap), plus automatic connection to the paired phone on startup.
 
 **Q: Can I filter out other Bluetooth devices from the connecting list on macOS?**
 A: Yes, the macOS client automatically filters paired Bluetooth devices by their Class of Device (CoD) major class, showing only phones (Major Class `Phone`) in the menu bar dropdown to avoid clutter from other peripherals.
