@@ -8,7 +8,7 @@ In short: type on your phone with the IME you already use every day → the text
 
 If BTKey saved you a few minutes of typing every day, consider buying me a coffee ☕ — it keeps the project alive and pays for the test devices.
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/billy1030)
+<a href="https://www.buymeacoffee.com/billy1030" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="32"></a>
 
 Your support goes toward:
 - Buying Bluetooth test phones and macOS/Windows hardware for regression testing
