@@ -1,4 +1,4 @@
-# BTKey-Chinese
+# BTKey
 
 **BTKey** stands for **Bluetooth Keyboard for Chinese**. It is a companion project that turns your Android phone into a Bluetooth input bridge, so you can simply use the phone's existing keyboard (e.g., Gboard) to type Chinese characters, emojis, or any arbitrary Unicode text and have it sent instantly to a PC (Windows/macOS).
 
@@ -6,7 +6,7 @@ In short: type on your phone with the IME you already use every day → the text
 
 ## Support / Donations
 
-If BTKey-Chinese saved you a few minutes of typing every day, consider buying me a coffee ☕ — it keeps the project alive and pays for the test devices.
+If BTKey saved you a few minutes of typing every day, consider buying me a coffee ☕ — it keeps the project alive and pays for the test devices.
 
 [![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/billy1030)
 
@@ -38,7 +38,7 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 
 | Android (Sender) | Windows (Receiver) |
 |:---:|:---:|
-| <img src="andorid.jpeg" alt="BTKey Android app — type Chinese and send" width="300"> | <img src="pc.png" alt="BTKey Chinese Windows settings" width="420"> |
+| <img src="andorid.jpeg" alt="BTKey Android app — type Chinese and send" width="300"> | <img src="pc.png" alt="BTKey Windows settings" width="420"> |
 | Type Chinese with Gboard and tap **Send** | Windows tray app settings & connection status |
 
 ---
@@ -67,10 +67,10 @@ Download the latest binaries from the [Releases](../../releases) page:
 - **Windows**: Launch the tray app. Setup the auto-start option if prompted.
 - **macOS**:
   - Launch `BtKeyChinese.app`.
-  - Go to **System Settings → Privacy & Security → Accessibility** and ensure `BTKey Chinese` is toggled **ON**.
+  - Go to **System Settings → Privacy & Security → Accessibility** and ensure `BTKey` is toggled **ON**.
   > [!IMPORTANT]
   > **macOS Accessibility Permission**:
-  > Whenever you rebuild or re-sign `BtKeyChinese.app`, macOS security invalidates the existing permission because the binary hash changed. You must remove `BTKey Chinese` from the Accessibility list (using the `-` button) and add it back (or toggle it OFF and ON again) for pasting to work.
+  > Whenever you rebuild or re-sign `BtKeyChinese.app`, macOS security invalidates the existing permission because the binary hash changed. You must remove `BTKey` from the Accessibility list (using the `-` button) and add it back (or toggle it OFF and ON again) for pasting to work.
 
 #### 4. Type & Send
 - On your phone, open the **BTKey** app, tap the text box, type Chinese using Gboard (or any keyboard), and tap **Send**.
@@ -118,7 +118,7 @@ Both applications share the same network message structure defined in `protocol/
 ## FAQ
 
 **Q: Why doesn't the macOS receiver paste anything?**
-A: You likely need to grant Accessibility permissions. Go to **System Settings → Privacy & Security → Accessibility**, remove `BTKey Chinese`, and add it again. 
+A: You likely need to grant Accessibility permissions. Go to **System Settings → Privacy & Security → Accessibility**, remove `BTKey`, and add it again. 
 
 **Q: Why does the macOS app fail to reconnect after a disconnection?**
 A: Stale baseband connections, system sleep/wake, or silent RFCOMM drops can interrupt Bluetooth links. v0.38 includes a bidirectional `PING`/`PONG` watchdog (10s probe / 25s timeout), macOS sleep/wake recovery, and exponential backoff reconnection (1s → 15s cap), plus automatic connection to the paired phone on startup.
