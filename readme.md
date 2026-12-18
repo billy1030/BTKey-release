@@ -38,7 +38,7 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 
 | Android (Sender) | Windows (Receiver) |
 |:---:|:---:|
-| <img src="andorid.jpeg" alt="BTKey Android app — type Chinese and send" width="300"> | <img src="pc.png" alt="BTKey Windows settings" width="420"> |
+| <img src="android-v038.png" alt="BTKey Android app v0.38 — type Chinese and send" width="260"> | <img src="pc.png" alt="BTKey Windows settings" width="420"> |
 | Type Chinese with Gboard and tap **Send** | Windows tray app settings & connection status |
 
 ---
@@ -49,7 +49,7 @@ BTKey overcomes this limitation by transmitting text inputs as raw UTF-8 payload
 
 Using Bluetooth Classic SPP (Serial Port Profile). Ideal for desktop/laptop computers.
 
-#### 1. Install the Apps
+#### 1. Install the Apps (v0.38)
 Download the latest binaries from the [Releases](../../releases) page:
 - **Android**: Sideload `BTKey-Chinese-0.38-release.apk` onto your phone. This is a regular app, not a system keyboard.
 - **Windows**: Download and run the latest `BtKeyChinese-windows.zip`. The .NET 8 Desktop Runtime is bundled in.
